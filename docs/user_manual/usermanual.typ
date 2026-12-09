@@ -3,7 +3,7 @@
 
 #show: userguide.with(
    plugin-name: "Traffic",
-   plugin-version: "0.8",
+   plugin-version: "0.10",
    platform: "ATAK",
    platform-version: "5.8.0",
 )

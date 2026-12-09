@@ -1,10 +1,11 @@
 ATAK Plugin — Traffic
 
-**Download Traffic 0.9** (pick the one matching your ATAK-CIV version, sideload, then load it in ATAK's Plugins manager):
+**Download Traffic 0.10** (pick the one matching your ATAK-CIV version, sideload, then load it in ATAK's Plugins manager):
 
-- **ATAK-CIV 5.6:** https://github.com/takwerx/traffic/releases/download/v0.9/ATAK-Plugin-Traffic-0.9--5.6.0-civ-release.apk
-- **ATAK-CIV 5.7:** https://github.com/takwerx/traffic/releases/download/v0.9/ATAK-Plugin-Traffic-0.9--5.7.0-civ-release.apk
-- **ATAK-CIV 5.8:** https://github.com/takwerx/traffic/releases/download/v0.9/ATAK-Plugin-Traffic-0.9--5.8.0-civ-release.apk
+- **ATAK-CIV 5.6:** https://github.com/takwerx/traffic/releases/download/v0.10/ATAK-Plugin-Traffic-0.10--5.6.0-civ-release.apk
+- **ATAK-CIV 5.7:** https://github.com/takwerx/traffic/releases/download/v0.10/ATAK-Plugin-Traffic-0.10--5.7.0-civ-release.apk
+- **ATAK-CIV 5.8:** https://github.com/takwerx/traffic/releases/download/v0.10/ATAK-Plugin-Traffic-0.10--5.8.0-civ-release.apk
+- **ATAK-CIV 5.9:** https://github.com/takwerx/traffic/releases/download/v0.10/ATAK-Plugin-Traffic-0.10--5.9.0-civ-release.apk
 
 All releases: https://github.com/takwerx/traffic/releases
 
@@ -68,6 +69,9 @@ Road incidents (511), new in 0.7:
 
 _________________________________________________________________
 STATUS
+
+Version 0.10: rebuilt for ATAK-CIV 5.9, next to the 5.6, 5.7 and 5.8 builds.
+The same plugin as 0.9; nothing else changed.
 
 Version 0.9: a tap on a 511 icon opens its details in the side pane, with no
 radial menu in between, and the Traffic Overlay status line no longer repeats
@@ -151,7 +155,7 @@ PORTS REQUIRED
 _________________________________________________________________
 EQUIPMENT REQUIRED
 
-  Android device supported by ATAK-CIV 5.6, 5.7 or 5.8.
+  Android device supported by ATAK-CIV 5.6, 5.7, 5.8 or 5.9.
   A network connection while the overlay is in use. Traffic is live data and has
   no meaningful offline mode -- cached tiles are, by definition, old traffic.
   Negligible storage: tiles land in ATAK's existing imagery cache; road
