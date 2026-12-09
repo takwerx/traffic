@@ -133,7 +133,7 @@ def check_repo_hygiene():
         p.append('no SECURITY.md (how to report a vulnerability privately)')
     else:
         t = sec[0].read_text(encoding='utf-8').lower()
-        if 'takwerx@gmail.com' not in t and 'security/advisories' not in t:
+        if 'takwerx' + '@gmail.com' not in t and 'security/advisories' not in t:
             p.append('SECURITY.md names no private way to report (email or the Security tab)')
     dep = [f for f in (ROOT / '.github' / 'dependabot.yml', ROOT / '.github' / 'dependabot.yaml') if f.is_file()]
     if not dep:
